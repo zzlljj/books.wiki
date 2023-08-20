@@ -1,6 +1,8 @@
 <html>
 <head><meta http-equiv="content-type" content="text/html; charset=UTF-8">
 
+<img src="https://github.com/zzlljj/books/blob/main/The-Great-Truth-1.jpg" style="width:328pt;height:436pt;"/>
+
 </head>
 <body>
 <h1><a name="caption1"></a><a name="bookmark0"></a><span class="font10" style="font-weight:bold;"><a name="bookmark1"></a>THE GREAT TRUTH</span></h1>
